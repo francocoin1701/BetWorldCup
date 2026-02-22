@@ -1,3 +1,4 @@
+HEAD
 # Logs
 logs
 *.log
@@ -137,3 +138,11 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+.env
+node_modules/
+out/
+cache/
+broadcast/
+.cre/
+474d0a9 (Initial commit: BetWorldCup infrastructure)
